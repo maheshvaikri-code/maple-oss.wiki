@@ -10,7 +10,7 @@
 <p><a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Tests-32%2F32%20PASSED-brightgreen" alt="Tests"></a>
 <a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Success%20Rate-100%25-brightgreen" alt="Success Rate"></a>
 <a href="https://github.com/your-repo/benchmarks"><img src="https://img.shields.io/badge/Performance-33x%20Faster-blue" alt="Performance"></a>
-<a href="https://claude.ai/chat/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a></p>
+<a href="https://claude.ai/chat/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License"></a></p>
 <hr>
 <h2>🚀 <strong>What is MAPLE?</strong></h2>
 <p>MAPLE (<strong>M</strong>ulti <strong>A</strong>gent <strong>P</strong>rotocol <strong>L</strong>anguage <strong>E</strong>ngine) is a revolutionary communication protocol that enables sophisticated coordination between AI agents, autonomous systems, and distributed applications.</p>
