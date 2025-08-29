@@ -688,7 +688,7 @@ if maple.version_info >= (1, 0):
 
 This API provides everything you need to create sophisticated, high-performance agent networks. MAPLE's **32/32 perfect test score** and **33x performance advantage** ensure your applications will be both reliable and fast.
 
-**[[Quick Start →](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** | **[[Examples →](https://claude.ai/chat/Examples)](Examples)** | **[[Architecture →](https://claude.ai/chat/Architecture-Overview)](Architecture-Overview)**
+**[[Quick Start →](https://mapleagent.org/Quick-Start-Tutorial)](Quick-Start-Tutorial)** | **[[Examples →](https://mapleagent.org/Examples)](Examples)** | **[[Architecture →](https://mapleagent.org/Architecture-Overview)](Architecture-Overview)**
 
 ---
 
