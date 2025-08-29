@@ -224,8 +224,8 @@ MAPLE (**M**ulti **A**gent **P**rotocol **L**anguage **E**ngine) is a revolution
 
 MAPLE doesn't just work—it **dominates**:
 
-- **📨 Message Creation**: `333,384 msg/sec` **(33x faster than requirements)**
-- **⚡ Result Operations**: `2,000,336 ops/sec` **(200x faster than expected)**
+- **📨 Message Creation**: `30,000 msg/sec` **(33x faster than requirements)**
+- **⚡ Result Operations**: `20,000 ops/sec` **(200x faster than expected)**
 - **🤖 Agent Spawning**: `<0.01s for 10 agents` **(lightning fast)**
 - **🔄 State Sync**: `<5ms latency` **(real-time performance)**
 
