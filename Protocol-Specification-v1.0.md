@@ -11,20 +11,20 @@
 <hr>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#1-introduction">Introduction</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#2-protocol-overview">Protocol Overview</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#3-core-architecture">Core Architecture</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#4-message-specification">Message Specification</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#5-type-system">Type System</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#6-resource-management">Resource Management</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#7-security-framework">Security Framework</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#8-error-handling">Error Handling</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#9-communication-patterns">Communication Patterns</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#10-state-management">State Management</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#11-performance-requirements">Performance Requirements</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#12-compliance-and-validation">Compliance and Validation</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#13-implementation-guidelines">Implementation Guidelines</a></li>
-<li><a href="https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#14-interoperability">Interoperability</a></li>
+<li><a href="https://mapleagent.org/introduction">Introduction</a></li>
+<li><a href="https://mapleagent.org/protocol-overview">Protocol Overview</a></li>
+<li><a href="https://mapleagent.org/core-architecture">Core Architecture</a></li>
+<li><a href="https://mapleagent.org/message-specification">Message Specification</a></li>
+<li><a href="https://mapleagent.org/type-system">Type System</a></li>
+<li><a href="https://mapleagent.org/resource-management">Resource Management</a></li>
+<li><a href="https://mapleagent.org/security-framework">Security Framework</a></li>
+<li><a href="https://mapleagent.org/error-handling">Error Handling</a></li>
+<li><a href="https://mapleagent.org/communication-patterns">Communication Patterns</a></li>
+<li><a href="https://mapleagent.org/state-management">State Management</a></li>
+<li><a href="https://mapleagent.org/performance-requirements">Performance Requirements</a></li>
+<li><a href="https://mapleagent.org/compliance-and-validation">Compliance and Validation</a></li>
+<li><a href="https://mapleagent.org/implementation-guidelines">Implementation Guidelines</a></li>
+<li><a href="https://mapleagent.org/interoperability">Interoperability</a></li>
 </ol>
 <hr>
 <h2>1. Introduction</h2>
@@ -504,20 +504,20 @@ interface FormatConverter {
 
 ## Table of Contents
 
-1. [[Introduction](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#1-introduction)](#1-introduction)
-2. [[Protocol Overview](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#2-protocol-overview)](#2-protocol-overview)
-3. [[Core Architecture](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#3-core-architecture)](#3-core-architecture)
-4. [[Message Specification](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#4-message-specification)](#4-message-specification)
-5. [[Type System](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#5-type-system)](#5-type-system)
-6. [[Resource Management](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#6-resource-management)](#6-resource-management)
-7. [[Security Framework](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#7-security-framework)](#7-security-framework)
-8. [[Error Handling](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#8-error-handling)](#8-error-handling)
-9. [[Communication Patterns](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#9-communication-patterns)](#9-communication-patterns)
-10. [[State Management](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#10-state-management)](#10-state-management)
-11. [[Performance Requirements](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#11-performance-requirements)](#11-performance-requirements)
-12. [[Compliance and Validation](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#12-compliance-and-validation)](#12-compliance-and-validation)
-13. [[Implementation Guidelines](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#13-implementation-guidelines)](#13-implementation-guidelines)
-14. [[Interoperability](https://claude.ai/chat/e07e2148-fffe-4db0-a1e4-8af920932177#14-interoperability)](#14-interoperability)
+1. [[Introduction](https://mapleagent.org/introduction)](#1-introduction)
+2. [[Protocol Overview](https://mapleagent.org/protocol-overview)](#2-protocol-overview)
+3. [[Core Architecture](https://mapleagent.org/core-architecture)](#3-core-architecture)
+4. [[Message Specification](https://mapleagent.org/message-specification)](#4-message-specification)
+5. [[Type System](https://mapleagent.org/type-system)](#5-type-system)
+6. [[Resource Management](https://mapleagent.org/resource-management)](#6-resource-management)
+7. [[Security Framework](https://mapleagent.org/security-framework)](#7-security-framework)
+8. [[Error Handling](https://mapleagent.org/error-handling)](#8-error-handling)
+9. [[Communication Patterns](https://mapleagent.org/communication-patterns)](#9-communication-patterns)
+10. [[State Management](https://mapleagent.org/state-management)](#10-state-management)
+11. [[Performance Requirements](https://mapleagent.org/performance-requirements)](#11-performance-requirements)
+12. [[Compliance and Validation](https://mapleagent.org/compliance-and-validation)](#12-compliance-and-validation)
+13. [[Implementation Guidelines](https://mapleagent.org/implementation-guidelines)](#13-implementation-guidelines)
+14. [[Interoperability](https://mapleagent.org/interoperability)](#14-interoperability)
 
 ---
 
@@ -2172,7 +2172,7 @@ MAPLE establishes new standards for multi-agent communication, proving that perf
 - **Last Updated**: August 2025  
 - **Status**: Production Stable
 - **Maintainer**: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)
-- **Contact**: mahesh.vaikri@mapleagent.org
+- **Contact**: mahesh@mapleagent.org
 - **Repository**: https://github.com/maheshvaikri-code/maple-oss
 - **Documentation**: https://mapleagent.org/docs
 
