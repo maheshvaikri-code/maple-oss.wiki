@@ -10,7 +10,7 @@
 <p><a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Tests-32%2F32%20PASSED-brightgreen" alt="Tests"></a>
 <a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Success%20Rate-100%25-brightgreen" alt="Success Rate"></a>
 <a href="https://github.com/your-repo/benchmarks"><img src="https://img.shields.io/badge/Performance-33x%20Faster-blue" alt="Performance"></a>
-<a href="https://claude.ai/chat/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License"></a></p>
+<a href="https://mapleagent.org/chat/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License"></a></p>
 <hr>
 <h2>🚀 <strong>What is MAPLE?</strong></h2>
 <p>MAPLE (<strong>M</strong>ulti <strong>A</strong>gent <strong>P</strong>rotocol <strong>L</strong>anguage <strong>E</strong>ngine) is a revolutionary communication protocol that enables sophisticated coordination between AI agents, autonomous systems, and distributed applications.</p>
@@ -81,31 +81,31 @@ if result.is_ok():
 <h2>📚 <strong>Documentation Structure</strong></h2>
 <h3><strong>📖 Core Documentation</strong></h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Installation-Guide">Installation Guide</a></strong> - Get MAPLE running in minutes</li>
-<li><strong><a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a></strong> - Your first MAPLE application</li>
-<li><strong><a href="https://claude.ai/chat/API-Reference">API Reference</a></strong> - Complete technical documentation</li>
-<li><strong><a href="https://claude.ai/chat/Architecture-Overview">Architecture Overview</a></strong> - System design and components</li>
+<li><strong><a href="https://mapleagent.org/Installation-Guide">Installation Guide</a></strong> - Get MAPLE running in minutes</li>
+<li><strong><a href="https://mapleagent.org/Quick-Start-Tutorial">Quick Start Tutorial</a></strong> - Your first MAPLE application</li>
+<li><strong><a href="https://mapleagent.org/API-Reference">API Reference</a></strong> - Complete technical documentation</li>
+<li><strong><a href="https://mapleagent.org/Architecture-Overview">Architecture Overview</a></strong> - System design and components</li>
 </ul>
 <h3><strong>🔧 Advanced Features</strong></h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Resource-Management">Resource Management</a></strong> - Advanced resource coordination</li>
-<li><strong><a href="https://claude.ai/chat/Security-Features">Security Features</a></strong> - Link Identification Mechanism &amp; encryption</li>
-<li><strong><a href="https://claude.ai/chat/Error-Handling">Error Handling</a></strong> - Robust error management with Result&lt;T,E&gt;</li>
-<li><strong><a href="https://claude.ai/chat/Performance-Optimization">Performance Optimization</a></strong> - Squeeze every bit of performance</li>
+<li><strong><a href="https://mapleagent.org/Resource-Management">Resource Management</a></strong> - Advanced resource coordination</li>
+<li><strong><a href="https://mapleagent.org/Security-Features">Security Features</a></strong> - Link Identification Mechanism &amp; encryption</li>
+<li><strong><a href="https://mapleagent.org/Error-Handling">Error Handling</a></strong> - Robust error management with Result&lt;T,E&gt;</li>
+<li><strong><a href="https://mapleagent.org/Performance-Optimization">Performance Optimization</a></strong> - Squeeze every bit of performance</li>
 </ul>
 <h3><strong>🎯 Use Cases &amp; Examples</strong></h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Use-Case-Industrial">Industrial Automation</a></strong> - Manufacturing and robotics</li>
-<li><strong><a href="https://claude.ai/chat/Use-Case-Autonomous">Autonomous Vehicles</a></strong> - Vehicle coordination systems</li>
-<li><strong><a href="https://claude.ai/chat/Use-Case-AI">Distributed AI</a></strong> - Multi-model AI orchestration</li>
-<li><strong><a href="https://claude.ai/chat/Use-Case-Financial">Financial Systems</a></strong> - High-frequency trading coordination</li>
+<li><strong><a href="https://mapleagent.org/Use-Case-Industrial">Industrial Automation</a></strong> - Manufacturing and robotics</li>
+<li><strong><a href="https://mapleagent.org/Use-Case-Autonomous">Autonomous Vehicles</a></strong> - Vehicle coordination systems</li>
+<li><strong><a href="https://mapleagent.org/Use-Case-AI">Distributed AI</a></strong> - Multi-model AI orchestration</li>
+<li><strong><a href="https://mapleagent.org/Use-Case-Financial">Financial Systems</a></strong> - High-frequency trading coordination</li>
 </ul>
 <h3><strong>🛠️ Development</strong></h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Contributing">Contributing Guide</a></strong> - Join the MAPLE community</li>
-<li><strong><a href="https://claude.ai/chat/Development-Setup">Development Setup</a></strong> - Set up development environment</li>
-<li><strong><a href="https://claude.ai/chat/Testing-Guide">Testing Guide</a></strong> - Run and add tests</li>
-<li><strong><a href="https://claude.ai/chat/Release-Process">Release Process</a></strong> - How releases are managed</li>
+<li><strong><a href="https://mapleagent.org/Contributing">Contributing Guide</a></strong> - Join the MAPLE community</li>
+<li><strong><a href="https://mapleagent.org/Development-Setup">Development Setup</a></strong> - Set up development environment</li>
+<li><strong><a href="https://mapleagent.org/Testing-Guide">Testing Guide</a></strong> - Run and add tests</li>
+<li><strong><a href="https://mapleagent.org/Release-Process">Release Process</a></strong> - How releases are managed</li>
 </ul>
 <hr>
 <h2>🌟 <strong>Why MAPLE Matters</strong></h2>
@@ -149,13 +149,13 @@ if result.is_ok():
 <h2>🔬 <strong>Academic &amp; Research</strong></h2>
 <p>MAPLE is backed by rigorous research and is ready for academic publication:</p>
  <ul>
-<li><strong><a href="https://claude.ai/chat/Research-Paper">Research Paper</a></strong> - Complete technical specification</li>
-<li><strong><a href="https://claude.ai/chat/Theoretical-Foundations">Theoretical Foundations</a></strong> - Mathematical models and proofs</li>
-<li><strong><a href="https://claude.ai/chat/Benchmarking">Benchmarking Methodology</a></strong> - How we achieved perfect scores</li>
+<li><strong><a href="https://mapleagent.org/Research-Paper">Research Paper</a></strong> - Complete technical specification</li>
+<li><strong><a href="https://mapleagent.org/Theoretical-Foundations">Theoretical Foundations</a></strong> - Mathematical models and proofs</li>
+<li><strong><a href="https://mapleagent.org/Benchmarking">Benchmarking Methodology</a></strong> - How we achieved perfect scores</li>
 </ul> -->
 <hr>
 <h2>📄 <strong>License</strong></h2>
-<p>MAPLE is released under the <strong>AGPL 3.0 License</strong>. See <a href="https://claude.ai/chat/LICENSE">LICENSE</a> for details.</p>
+<p>MAPLE is released under the <strong>AGPL 3.0 License</strong>. See <a href="https://mapleagent.org/LICENSE">LICENSE</a> for details.</p>
 <hr>
 <h2>🙏 <strong>Acknowledgments</strong></h2>
 <p><strong>Created by</strong>: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)</p>
@@ -163,7 +163,7 @@ if result.is_ok():
 <hr>
 <div align="left">
 <h2>🎊 <strong>Ready to Build the Future of Multi-Agent Systems?</strong></h2>
-<p><strong><a href="https://claude.ai/chat/Quick-Start-Tutorial">Get Started Now</a></strong> | <strong><a href="https://claude.ai/chat/Examples">View Examples</a></strong> | <strong><a href="https://discord.gg/maple">Join Community</a></strong></p>
+<p><strong><a href="https://mapleagent.org/Quick-Start-Tutorial">Get Started Now</a></strong> | <strong><a href="https://mapleagent.org/Examples">View Examples</a></strong> | <strong><a href="https://discord.gg/maple">Join Community</a></strong></p>
 <hr>
 <p><em>MAPLE - Where Agents Communicate Perfectly</em> 🍁</p>
 </div></body></html><!--EndFragment-->
@@ -289,28 +289,28 @@ if result.is_ok():
 ## 📚 **Documentation Structure**
 
 ### **📖 Core Documentation**
-- **[[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide)** - Get MAPLE running in minutes
-- **[[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** - Your first MAPLE application
-- **[[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)** - Complete technical documentation
-- **[[Architecture Overview](https://claude.ai/chat/Architecture-Overview)](Architecture-Overview)** - System design and components
+- **[[Installation Guide](https://mapleagent.orgInstallation-Guide)](Installation-Guide)** - Get MAPLE running in minutes
+- **[[Quick Start Tutorial](https://mapleagent.org/Quick-Start-Tutorial)](Quick-Start-Tutorial)** - Your first MAPLE application
+- **[[API Reference](https://mapleagent.org/API-Reference)](API-Reference)** - Complete technical documentation
+- **[[Architecture Overview](https://mapleagent.org/Architecture-Overview)](Architecture-Overview)** - System design and components
 
 ### **🔧 Advanced Features**
-- **[[Resource Management](https://claude.ai/chat/Resource-Management)](Resource-Management)** - Advanced resource coordination
-- **[[Security Features](https://claude.ai/chat/Security-Features)](Security-Features)** - Link Identification Mechanism & encryption
-- **[[Error Handling](https://claude.ai/chat/Error-Handling)](Error-Handling)** - Robust error management with Result<T,E>
-- **[[Performance Optimization](https://claude.ai/chat/Performance-Optimization)](Performance-Optimization)** - Squeeze every bit of performance
+- **[[Resource Management](https://mapleagent.org/Resource-Management)](Resource-Management)** - Advanced resource coordination
+- **[[Security Features](https://mapleagent.org/Security-Features)](Security-Features)** - Link Identification Mechanism & encryption
+- **[[Error Handling](https://mapleagent.org/Error-Handling)](Error-Handling)** - Robust error management with Result<T,E>
+- **[[Performance Optimization](https://mapleagent.org/Performance-Optimization)](Performance-Optimization)** - Squeeze every bit of performance
 
 ### **🎯 Use Cases & Examples**
-- **[[Industrial Automation](https://claude.ai/chat/Use-Case-Industrial)](Use-Case-Industrial)** - Manufacturing and robotics
-- **[[Autonomous Vehicles](https://claude.ai/chat/Use-Case-Autonomous)](Use-Case-Autonomous)** - Vehicle coordination systems
-- **[[Distributed AI](https://claude.ai/chat/Use-Case-AI)](Use-Case-AI)** - Multi-model AI orchestration
-- **[[Financial Systems](https://claude.ai/chat/Use-Case-Financial)](Use-Case-Financial)** - High-frequency trading coordination
+- **[[Industrial Automation](https://mapleagent.org/Use-Case-Industrial)](Use-Case-Industrial)** - Manufacturing and robotics
+- **[[Autonomous Vehicles](https://mapleagent.org/Use-Case-Autonomous)](Use-Case-Autonomous)** - Vehicle coordination systems
+- **[[Distributed AI](https://mapleagent.org/Use-Case-AI)](Use-Case-AI)** - Multi-model AI orchestration
+- **[[Financial Systems](https://mapleagent.org/Use-Case-Financial)](Use-Case-Financial)** - High-frequency trading coordination
 
 ### **🛠️ Development**
-- **[[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)** - Join the MAPLE community
-- **[[Development Setup](https://claude.ai/chat/Development-Setup)](Development-Setup)** - Set up development environment
-- **[[Testing Guide](https://claude.ai/chat/Testing-Guide)](Testing-Guide)** - Run and add tests
-- **[[Release Process](https://claude.ai/chat/Release-Process)](Release-Process)** - How releases are managed
+- **[[Contributing Guide](https://mapleagent.org/Contributing)](Contributing)** - Join the MAPLE community
+- **[[Development Setup](https://mapleagent.org/Development-Setup)](Development-Setup)** - Set up development environment
+- **[[Testing Guide](https://mapleagent.org/Testing-Guide)](Testing-Guide)** - Run and add tests
+- **[[Release Process](https://mapleagent.org/Release-Process)](Release-Process)** - How releases are managed
 
 ---
 
@@ -359,15 +359,15 @@ if result.is_ok():
 
 MAPLE is backed by rigorous research and is ready for academic publication:
 
-- **[[Research Paper](https://claude.ai/chat/Research-Paper)](Research-Paper)** - Complete technical specification
-- **[[Theoretical Foundations](https://claude.ai/chat/Theoretical-Foundations)](Theoretical-Foundations)** - Mathematical models and proofs
-- **[[Benchmarking Methodology](https://claude.ai/chat/Benchmarking)](Benchmarking)** - How we achieved perfect scores
+- **[[Research Paper](https://mapleagent.org/chat/Research-Paper)](Research-Paper)** - Complete technical specification
+- **[[Theoretical Foundations](https://mapleagent.org/chat/Theoretical-Foundations)](Theoretical-Foundations)** - Mathematical models and proofs
+- **[[Benchmarking Methodology](https://mapleagent.org/chat/Benchmarking)](Benchmarking)** - How we achieved perfect scores
 
 ---
 -->
 ## 📄 **License**
 
-MAPLE is released under the **AGPL 3.0 License**. See [[LICENSE](https://claude.ai/chat/LICENSE)](LICENSE) for details.
+MAPLE is released under the **AGPL 3.0 License**. See [[LICENSE](https://mapleagent.org/chat/LICENSE)](LICENSE) for details.
 
 ---
 
@@ -382,7 +382,7 @@ Special thanks to the open-source community and all contributors who helped make
 
 ## 🎊 **Ready to Build the Future of Multi-Agent Systems?**
 
-**[[Get Started Now](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** | **[[View Examples](https://claude.ai/chat/Examples)](Examples)** | **[[Join Community](https://discord.gg/maple)](https://discord.gg/maple)**
+**[[Get Started Now](https://mapleagent.org/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** | **[[View Examples](https://mapleagent.org/chat/Examples)](Examples)** | **[[Join Community](https://discord.gg/maple)](https://discord.gg/maple)**
 
 ---
 
