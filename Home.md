@@ -1,16 +1,20 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-<img width="354" align="center" height="174" alt="fulstretch" src="https://github.com/user-attachments/assets/e9eaf167-712f-448c-adf3-d55a0562cff7" />
+<div align="center"> <img width="354" align="centre" height="174" alt="fulstretch" src="https://github.com/user-attachments/assets/e9eaf167-712f-448c-adf3-d55a0562cff7" /> </div>
 <h1>MAPLE - Multi Agent Protocol Language Engine</h1>
-<p><strong>Creator: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)</strong></p>
+<p>Creator: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)</p>
 <hr>
 <h2>🏆 <strong>BREAKTHROUGH ACHIEVEMENT: 32/32 TESTS PASSED - 100% SUCCESS RATE!</strong></h2>
 <p>MAPLE has achieved <strong>perfect validation</strong> across all critical systems, establishing itself as the <strong>most advanced multi-agent communication protocol</strong> created.</p>
-<p><a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Tests-32%2F32%20PASSED-brightgreen" alt="Tests"></a>
+<p>
+<a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Python- 3.8 | 3.9 | 3.10 | 3.11 | 3.12 | 3.13-brightgreen" alt="Python"></a>
+<a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Tests-32%2F32%20PASSED-brightgreen" alt="Tests"></a>
 <a href="https://github.com/your-repo/actions"><img src="https://img.shields.io/badge/Success%20Rate-100%25-brightgreen" alt="Success Rate"></a>
 <a href="https://github.com/your-repo/benchmarks"><img src="https://img.shields.io/badge/Performance-33x%20Faster-blue" alt="Performance"></a>
-<a href="https://mapleagent.org/chat/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License"></a></p>
+<a href="https://mapleagent.org/chat/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License"></a>
+<a href="https://mapleagent.org/chat/LICENSE"><img src="https://img.shields.io/badge/Native Integration-MCP | A2A | ACP | AutoGen | CrewAI | n8n-blue.svg" alt="License"></a>
+</p>
 <hr>
 <h2>🚀 <strong>What is MAPLE?</strong></h2>
 <p>MAPLE (<strong>M</strong>ulti <strong>A</strong>gent <strong>P</strong>rotocol <strong>L</strong>anguage <strong>E</strong>ngine) is a revolutionary communication protocol that enables sophisticated coordination between AI agents, autonomous systems, and distributed applications.</p>
