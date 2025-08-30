@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-<img width="354" height="174" alt="fulstretch" src="https://github.com/user-attachments/assets/e9eaf167-712f-448c-adf3-d55a0562cff7" />
+<img width="354" align="center" height="174" alt="fulstretch" src="https://github.com/user-attachments/assets/e9eaf167-712f-448c-adf3-d55a0562cff7" />
 <h1>MAPLE - Multi Agent Protocol Language Engine</h1>
 <p><strong>Creator: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)</strong></p>
 <hr>
