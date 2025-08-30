@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><img width="358" height="358" alt="maple358" src="https://github.com/user-attachments/assets/9bc9e634-f63d-4d0d-aec7-973561b86d82" />
-<img width="358" height="358" alt="mapleagents-358" src="https://github.com/user-attachments/assets/73868a46-7853-44f2-9fea-66d74edf5e9e" />
+<img width="354" height="174" alt="fulstretch" src="https://github.com/user-attachments/assets/e9eaf167-712f-448c-adf3-d55a0562cff7" />
 <h1>MAPLE - Multi Agent Protocol Language Engine</h1>
 <p><strong>Creator: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)</strong></p>
 <hr>
