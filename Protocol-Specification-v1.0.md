@@ -1,13 +1,15 @@
+> **Note**: This is the v1.0 protocol specification. For the v1.1.0 autonomous agentic AI additions, see [[Autonomous Agent Guide]] and [[API Reference]].
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>MAPLE Protocol Specification v1.0</h1>
 <h2>Multi Agent Protocol Language Engine - Technical Specification</h2>
 <p><strong>Creator:</strong> Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)<br>
 <strong>Version:</strong> 1.0.0<br>
-<strong>Status:</strong> Production Stable<br>
+<strong>Status:</strong> Production Stable — superseded by v1.1.0 (Autonomous Agentic AI)<br>
 <strong>Date:</strong> August 2025<br>
-<strong>Validation Score:</strong> 32/32 Tests Passed (100% Success Rate)<br>
-<strong>Performance:</strong> 33× improvement over industry standards</p>
+<strong>Current Version:</strong> v1.1.0 — 818 Tests Passed, 80% Coverage<br>
+<strong>Performance:</strong> 100,000+ msg/sec, 500,000+ ops/sec</p>
 <hr>
 <h2>Table of Contents</h2>
 <ol>

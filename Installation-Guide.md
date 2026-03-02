@@ -1,369 +1,235 @@
-# 🛠️ MAPLE Installation Guide
+# MAPLE Installation Guide
 
 **Creator: Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri)**
 
 ---
 
-## 📋 **Prerequisites**
+## Prerequisites
 
-### **System Requirements**
-- **Python**: 3.8+ (recommended: 3.11+)
-- **OS**: Windows 10/11, macOS 10.15+, Linux (Ubuntu 20.04+)
-- **Memory**: Minimum 4GB RAM (recommended: 8GB+)
-- **Storage**: 500MB free space
-
-### **Dependencies**
-MAPLE has minimal dependencies by design:
-- `asyncio` (Python standard library)
-- `json` (Python standard library)  
-- `threading` (Python standard library)
-- `cryptography` (for security features)
-- `websockets` (for broker communication)
+- **Python**: 3.9+ (recommended: 3.12)
+- **OS**: Windows 10/11, macOS 12+, Linux (Ubuntu 20.04+)
+- **pip**: 21.0+
 
 ---
 
-## 🚀 **Quick Installation**
+## Install from PyPI
 
-### **Option 1: From GitHub (Recommended)**
+```bash
+# Core installation
+pip install maple-oss
+
+# With LLM support (OpenAI, Anthropic)
+pip install maple-oss[llm]
+
+# With security features (JWT authentication)
+pip install maple-oss[security]
+
+# With performance extras (uvloop, orjson)
+pip install maple-oss[performance]
+
+# Everything
+pip install maple-oss[all]
+```
+
+### Verify Installation
+
+```bash
+python -c "
+import maple
+from maple import Agent, Message, Config, Result
+from maple import AutonomousAgent, AutonomousConfig, LLMConfig
+from maple import Tool, ToolRegistry, MemoryManager
+print(f'MAPLE v{maple.__version__} installed successfully')
+"
+```
+
+---
+
+## Install from Source
+
 ```bash
 # Clone the repository
 git clone https://github.com/maheshvaikri-code/maple-oss.git
 cd maple-oss
 
 # Create virtual environment
-python -m venv maple-env
+python -m venv venv
 
-# Activate virtual environment
-# On Windows:
-maple-env\Scripts\activate
-# On macOS/Linux:
-source maple-env/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Verify installation
-python -c "import maple; print('MAPLE installed successfully!')"
-```
-
-### **Option 2: Development Installation**
-```bash
-# Clone with development branches
-git clone https://github.com/maheshvaikri-code/maple-oss.git
-cd maple-oss
-
-# Switch to development branch (optional)
-git checkout develop
+# Activate
+# Windows:
+venv\Scripts\activate
+# macOS/Linux:
+source venv/bin/activate
 
 # Install in development mode
-pip install -e .
+pip install -e ".[dev,security,llm]"
 
-# Install development dependencies
-pip install -r requirements-dev.txt
-
-# Run tests to verify
-python -m pytest tests/ -v
+# Run tests to verify (818 tests)
+python -m pytest tests/ -v --tb=short -q
 ```
 
 ---
 
-## 🐳 **Docker Installation**
+## Optional Dependencies
 
-### **Using Pre-built Image**
-```bash
-# Pull the latest MAPLE image
-docker pull maple/maple-oss:latest
-
-# Run MAPLE container
-docker run -p 8080:8080 maple/maple-oss:latest
-
-# Run with custom configuration
-docker run -p 8080:8080 -v /path/to/config:/app/config maple/maple-oss:latest
-```
-
-### **Build from Source**
-```bash
-# Clone repository
-git clone https://github.com/maheshvaikri-code/maple-oss.git
-cd maple-oss
-
-# Build Docker image
-docker build -t maple-local .
-
-# Run your local build
-docker run -p 8080:8080 maple-local
-```
+| Extra | Packages | Purpose |
+|-------|----------|---------|
+| `llm` | openai, anthropic | LLM provider support for AutonomousAgent |
+| `security` | pyjwt | JWT authentication |
+| `performance` | uvloop, orjson | High-performance event loop and serialization |
+| `dev` | pytest, black, flake8, mypy, bandit | Development and testing tools |
+| `all` | All of the above | Complete installation |
 
 ---
 
-## ⚙️ **Configuration**
+## Platform Setup
 
-### **Basic Configuration**
-Create a `maple_config.json` file:
-
-```json
-{
-  "broker": {
-    "host": "localhost",
-    "port": 8080,
-    "protocol": "websocket"
-  },
-  "security": {
-    "authentication": "jwt",
-    "encryption": "AES256",
-    "require_links": true
-  },
-  "performance": {
-    "connection_pool_size": 10,
-    "max_concurrent_requests": 50,
-    "message_buffer_size": 1000
-  },
-  "logging": {
-    "level": "INFO",
-    "format": "json",
-    "file": "maple.log"
-  }
-}
-```
-
-### **Environment Variables**
-```bash
-# Basic configuration
-export MAPLE_BROKER_HOST=localhost
-export MAPLE_BROKER_PORT=8080
-export MAPLE_LOG_LEVEL=INFO
-
-# Security settings
-export MAPLE_SECURITY_KEY=/path/to/security.key
-export MAPLE_REQUIRE_AUTHENTICATION=true
-
-# Performance tuning
-export MAPLE_MAX_AGENTS=1000
-export MAPLE_MESSAGE_TIMEOUT=30
-```
-
----
-
-## 🧪 **Verification**
-
-### **Run Basic Tests**
-```bash
-# Test core functionality
-python -m maple.tests.test_core
-
-# Test message system
-python -m maple.tests.test_messages
-
-# Run all tests (this should show 32/32 passed)
-python -m pytest tests/ -v --tb=short
-```
-
-### **Quick Functionality Check**
-```python
-# test_installation.py
-from maple import Agent, Message, Config, Priority
-
-def test_basic_functionality():
-    # Create test configuration
-    config = Config(
-        agent_id="test_agent",
-        broker_url="localhost:8080"
-    )
-    
-    # Create agent
-    agent = Agent(config)
-    
-    # Test message creation
-    message = Message(
-        message_type="TEST",
-        priority=Priority.HIGH,
-        payload={"test": "data"}
-    )
-    
-    print("✅ Basic functionality verified!")
-    return True
-
-if __name__ == "__main__":
-    test_basic_functionality()
-```
-
----
-
-## 🔧 **Platform-Specific Setup**
-
-### **Windows**
+### Windows
 ```powershell
-# Install Python from python.org (3.11+ recommended)
-# Open PowerShell as Administrator
+# Install Python from python.org (3.12 recommended)
+pip install maple-oss[all]
 
-# Install Git
-winget install Git.Git
-
-# Clone and setup
-git clone https://github.com/maheshvaikri-code/maple-oss.git
-cd maple-oss
-python -m venv maple-env
-.\maple-env\Scripts\Activate.ps1
-pip install -r requirements.txt
-
-# Add to PATH (optional)
-$env:PATH += ";C:\path\to\maple-oss"
+# Verify
+python -c "import maple; print(maple.__version__)"
 ```
 
-### **macOS**
+### macOS
 ```bash
-# Install Homebrew (if not already installed)
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+# Install Python via Homebrew
+brew install python@3.12
 
-# Install Python and Git
-brew install python@3.11 git
-
-# Clone and setup
-git clone https://github.com/maheshvaikri-code/maple-oss.git
-cd maple-oss
-python3.11 -m venv maple-env
-source maple-env/bin/activate
-pip install -r requirements.txt
-
-# Add to shell profile (optional)
-echo 'export PATH="/path/to/maple-oss:$PATH"' >> ~/.zshrc
-source ~/.zshrc
+# Install MAPLE
+pip3 install maple-oss[all]
 ```
 
-### **Linux (Ubuntu/Debian)**
+### Linux (Ubuntu/Debian)
 ```bash
-# Update package lists
 sudo apt update
+sudo apt install python3.12 python3.12-venv python3-pip
 
-# Install dependencies
-sudo apt install python3.11 python3.11-venv python3-pip git
-
-# Clone and setup
-git clone https://github.com/maheshvaikri-code/maple-oss.git
-cd maple-oss
-python3.11 -m venv maple-env
-source maple-env/bin/activate
-pip install -r requirements.txt
-
-# Install system-wide (optional)
-sudo pip install -e .
+pip install maple-oss[all]
 ```
 
 ---
 
-## 🚀 **Performance Optimization**
+## Configuration
 
-### **Production Settings**
-```json
-{
-  "performance": {
-    "connection_pool_size": 50,
-    "max_concurrent_requests": 200,
-    "message_buffer_size": 10000,
-    "enable_compression": true,
-    "batch_processing": true,
-    "async_mode": true
-  }
-}
-```
+### Basic Agent Configuration
 
-### **Memory Optimization**
 ```python
-# maple_config.py
-import maple
+from maple import Agent, Config
 
-# Configure for high-performance
-maple.configure({
-    'memory_limit': '4GB',
-    'gc_threshold': 10000,
-    'message_cache_size': 50000,
-    'enable_memory_profiling': True
-})
+config = Config(
+    agent_id="my_agent",
+    broker_url="localhost:8080"
+)
+
+agent = Agent(config)
+agent.start()
+```
+
+### Autonomous Agent Configuration
+
+```python
+from maple import AutonomousAgent, AutonomousConfig, LLMConfig
+
+config = AutonomousConfig(
+    llm=LLMConfig(
+        provider="openai",       # or "anthropic"
+        model="gpt-4",
+        api_key="your-key",      # or set OPENAI_API_KEY env var
+        temperature=0.7,
+        max_tokens=4096
+    ),
+    max_reasoning_steps=20,
+    working_memory_tokens=8000,
+    reflection_frequency=5
+)
+
+agent = AutonomousAgent("my_agent", autonomy_config=config)
+```
+
+### Environment Variables
+
+```bash
+# LLM API keys
+export OPENAI_API_KEY=sk-...
+export ANTHROPIC_API_KEY=sk-ant-...
+
+# Broker configuration
+export MAPLE_BROKER_URL=nats://localhost:4222
 ```
 
 ---
 
-## 🐛 **Troubleshooting**
+## Verification
 
-### **Common Issues**
-
-#### **Issue**: Import Error
+### Run Tests
 ```bash
+# All tests (818 tests, ~80% coverage)
+python -m pytest tests/ -v --tb=short -q
+
+# With coverage report
+python -m pytest tests/ --cov=maple --cov-report=term-missing -q
+
+# Specific test suites
+python -m pytest tests/autonomy/ -v    # Autonomy tests
+python -m pytest tests/llm/ -v         # LLM provider tests
+python -m pytest tests/security/ -v    # Security tests
+```
+
+### Quick Functionality Check
+```python
+from maple import Agent, Config, Message, Result
+
+# Test core functionality
+config = Config(agent_id="test", broker_url="localhost:8080")
+agent = Agent(config)
+
+msg = Message("TEST", payload={"data": "hello"})
+result = Result.ok(42)
+assert result.is_ok()
+assert result.unwrap() == 42
+
+print("MAPLE is working correctly!")
+```
+
+---
+
+## Troubleshooting
+
+### Import Error
+```
 ImportError: No module named 'maple'
 ```
-**Solution**:
+**Solution**: Ensure you installed `maple-oss` (not `maple`):
 ```bash
-# Ensure virtual environment is activated
-source maple-env/bin/activate  # Linux/macOS
-# or
-maple-env\Scripts\activate     # Windows
-
-# Reinstall if necessary
-pip install -e .
+pip install maple-oss
 ```
 
-#### **Issue**: Broker Connection Failed
-```bash
-ConnectionError: Unable to connect to broker at localhost:8080
+### JWT Tests Fail
 ```
-**Solution**:
+Failed to generate JWT: 'NoneType' object has no attribute 'encode'
+```
+**Solution**: Install the security extras:
 ```bash
-# Check if broker is running
-netstat -an | grep 8080
-
-# Start broker manually
-python -m maple.broker --host localhost --port 8080
+pip install maple-oss[security]
 ```
 
-#### **Issue**: Permission Denied
-```bash
-PermissionError: [Errno 13] Permission denied
+### LLM Provider Not Found
 ```
-**Solution**:
-```bash
-# Fix file permissions
-chmod +x maple-oss/bin/*
-chmod 755 maple-oss/
-
-# Or run as administrator (Windows)
+Provider 'openai' not available
 ```
-
-### **Getting Help**
-
-If you encounter issues:
-
-1. **Check the logs**: `tail -f maple.log`
-2. **Run diagnostics**: `python -m maple.diagnostics`
-3. **Search existing issues**: [[GitHub Issues](https://github.com/maheshvaikri-code/maple-oss/issues)](https://github.com/maheshvaikri-code/maple-oss/issues)
-4. **Ask the community**: [[Discord](https://discord.gg/maple)](https://discord.gg/maple) or [[Discussions](https://github.com/maheshvaikri-code/maple-oss/discussions)](https://github.com/maheshvaikri-code/maple-oss/discussions)
+**Solution**: Install the LLM extras:
+```bash
+pip install maple-oss[llm]
+```
 
 ---
 
-## ✅ **Installation Complete!**
+## Next Steps
 
-Once installed, you should see:
-```bash
-✅ MAPLE Core: Ready
-✅ Message System: Active  
-✅ Security Layer: Enabled
-✅ Broker Connection: Established
-✅ All Tests: 32/32 Passed
-
-🎉 MAPLE is ready to use!
-```
-
-**Next Steps:**
-- 📖 **[[Quick Start Tutorial](https://mapleagent.org/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** - Build your first agent
-- 🏗️ **[[Architecture Overview](https://mapleagent.org/chat/Architecture-Overview)](Architecture-Overview)** - Understand how MAPLE works
-- 📚 **[[API Reference](https://mapleagent.org/chat/API-Reference)](API-Reference)** - Explore all features
-- 🎯 **[[Examples](https://mapleagent.org/chat/Examples)](Examples)** - See MAPLE in action
-
----
-
-<div align="center">
-
-**Ready to revolutionize multi-agent communication?**
-
-**[[Start Building →](https://mapleagent.org/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)**
-
-</div>
+- [[Home]] — Project overview
+- [[API Reference]] — Complete API documentation
+- [[Autonomous Agent Guide]] — Build autonomous agents
+- [Examples](https://github.com/maheshvaikri-code/maple-oss/tree/main/examples) — Working code examples

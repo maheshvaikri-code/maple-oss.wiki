@@ -1,1 +1,1 @@
-Copyright (C) 2025 Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri) License AGPL 3.0
+MAPLE v1.1.0 | Copyright (C) 2025-2026 Mahesh Vaijainthymala Krishnamoorthy (Mahesh Vaikri) | License AGPL 3.0
